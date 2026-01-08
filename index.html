@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dictionary App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Dictionary</h1>
+
+    <div class="search-box">
+      <input type="text" id="wordInput" placeholder="Enter a word">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <p id="error" class="error"></p>
+
+    <div id="result" class="result">
+      <h2 id="word"></h2>
+      <p id="phonetic"></p>
+      <button id="audioBtn" class="audio-btn" style="display:none;">Play Audio</button>
+
+      <p><strong>Part of Speech:</strong> <span id="partOfSpeech"></span></p>
+      <p><strong>Meaning:</strong> <span id="meaning"></span></p>
+      <p><strong>Example:</strong> <span id="example"></span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
